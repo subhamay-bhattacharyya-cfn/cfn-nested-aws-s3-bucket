@@ -1,19 +1,19 @@
 # CloudFormation Nested Stack Template :  S3 Bucket
 
 <!-- Row 1: Status - Most Important -->
-[![Release](https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-s3-bucket/actions/workflows/release.yaml/badge.svg)](https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-s3-bucket)&nbsp;[![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-blue?logo=github)](https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-s3-bucket)&nbsp;[![Issues](https://img.shields.io/github/issues/subhamay-bhattacharyya-cfn/cfn-nested-aws-s3-bucket)](https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-s3-bucket/issues)&nbsp;[![Last Commit](https://img.shields.io/github/last-commit/subhamay-bhattacharyya-cfn/cfn-nested-aws-s3-bucket)](https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-s3-bucket/commits)
+[![Release](https://img.shields.io/github/v/release/subhamay-bhattacharyya-cfn/cfn-nested-aws-s3-bucket?label=Release)](https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-s3-bucket/releases)&nbsp;[![Release Workflow](https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-s3-bucket/actions/workflows/ci.yaml/badge.svg)](https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-s3-bucket/actions/workflows/ci.yaml)&nbsp;[![Issues](https://img.shields.io/github/issues/subhamay-bhattacharyya-cfn/cfn-nested-aws-s3-bucket)](https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-s3-bucket/issues)&nbsp;[![Last Commit](https://img.shields.io/github/last-commit/subhamay-bhattacharyya-cfn/cfn-nested-aws-s3-bucket)](https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-s3-bucket/commits)
 
 <!-- Row 2: Code Quality -->
-[![Top Language](https://img.shields.io/github/languages/top/subhamay-bhattacharyya-cfn/cfn-nested-aws-s3-bucket)](https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-s3-bucket)&nbsp;[![Commits](https://img.shields.io/github/commit-activity/t/subhamay-bhattacharyya-cfn/cfn-nested-aws-s3-bucket)](https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-s3-bucket/commits)
+[![Top Language](https://img.shields.io/badge/Languages-YAML-blue)](https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-s3-bucket)&nbsp;[![Commits](https://img.shields.io/github/commit-activity/t/subhamay-bhattacharyya-cfn/cfn-nested-aws-s3-bucket)](https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-s3-bucket/commits)
 
 <!-- Row 3: Tech Stack -->
-[![CloudFormation](https://img.shields.io/badge/CloudFormation-IaC-orange?logo=amazon&logoColor=white)](https://aws.amazon.com/cloudformation/)&nbsp;[![Built with Claude Code](https://img.shields.io/badge/Built_with-Claude_Code-D97757?logo=anthropic&logoColor=white)](https://claude.ai/)
+[![CloudFormation](https://img.shields.io/badge/CloudFormation-IaC-orange?logo=amazonaws&logoColor=white)](https://aws.amazon.com/cloudformation/)&nbsp;[![Built with Claude Code](https://img.shields.io/badge/Built_with-Claude_Code-D97757?logo=anthropic&logoColor=white)](https://claude.ai/)
 
 <!-- Row 4: Repository Info -->
 [![Files](https://img.shields.io/github/directory-file-count/subhamay-bhattacharyya-cfn/cfn-nested-aws-s3-bucket)](https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-s3-bucket)&nbsp;[![Repo Size](https://img.shields.io/github/repo-size/subhamay-bhattacharyya-cfn/cfn-nested-aws-s3-bucket)](https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-s3-bucket)&nbsp;[![Release Date](https://img.shields.io/github/release-date/subhamay-bhattacharyya-cfn/cfn-nested-aws-s3-bucket)](https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-s3-bucket/releases)
 
 <!-- Row 5: Custom Metrics -->
-[![Custom Endpoint](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/bsubhamay/bc68df66aeb973d594261ab6d6c45567/raw/cfn-nested-aws-s3-bucket.json)](https://gist.github.com/subhamay-bhattacharyya/bc68df66aeb973d594261ab6d6c45567)
+[![Custom Endpoint](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/bsubhamay/7dcb25da448d31b4669f65668fb1fcab/raw/cfn-nested-aws-ecr-repository.json)](https://gist.github.com/subhamay-bhattacharyya/7dcb25da448d31b4669f65668fb1fcab)
 
 This repository contains a reusable nested CloudFormation template for deploying S3 buckets with enterprise-grade security best practices and flexible configuration options.
 
