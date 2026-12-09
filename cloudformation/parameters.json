@@ -1,0 +1,10 @@
+{
+  "ProjectName": "cfn-nested",
+  "BucketBaseName": "s3-bucket",
+  "Environment": "devl",
+  "CiSuffix": "",
+  "KmsKey": "alias/SB-KMS",
+  "EnableBucketKey": "true",
+  "EnableLogging": "false",
+  "WebsiteConfiguration": "true"
+}
